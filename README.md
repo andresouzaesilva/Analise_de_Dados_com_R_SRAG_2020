@@ -16,6 +16,8 @@ Comunicar resultados de forma clara e profissional
 
 Projeto desenvolvido com foco em portfólio profissional, voltado a recrutadores e líderes técnicos da área de Dados.
 
+
+
 -> Dataset
 
 Fonte: Base pública de registros de SRAG – 2020
@@ -27,6 +29,8 @@ Variáveis: Demográficas, temporais e regionais
 Formato: CSV (separador ;)
 
 Durante o processo, foi realizada uma redução estratégica de colunas, mantendo apenas as variáveis relevantes para a análise.
+
+
 
 -> Tecnologias Utilizadas
 
@@ -42,31 +46,35 @@ Análise de frequências: sampling, TeachingSampling
 
 -> Etapas da Análise
 
+
+
 - Preparação e Limpeza dos Dados
 
-Remoção de colunas irrelevantes
+- Remoção de colunas irrelevantes
 
-Renomeação de variáveis para melhor legibilidade
+- Renomeação de variáveis para melhor legibilidade
 
-Conversão de datas para o formato Date
+- Conversão de datas para o formato Date
 
-Tratamento de valores ausentes (NA) e categorização explícita de valores ignorados
+- Tratamento de valores ausentes (NA) e categorização explícita de valores ignorados
 
 - Análise Exploratória
 
-Distribuição de casos por sexo, raça e zona geográfica
+- Distribuição de casos por sexo, raça e zona geográfica
 
-Análise temporal dos casos ao longo do ano
+- Análise temporal dos casos ao longo do ano
 
-Estatísticas descritivas da variável idade
+- Estatísticas descritivas da variável idade
 
 - Detecção e Tratamento de Outliers
 
-Identificação de outliers via boxplot
+- Identificação de outliers via boxplot
 
-Criação de dataset ajustado para análises estatísticas mais robustas
+- Criação de dataset ajustado para análises estatísticas mais robustas
 
-- Visualizações Criadas
+  
+
+-> Visualizações Criadas
 
 * Gráficos de barras (simples, empilhados e agrupados)
 
@@ -82,6 +90,8 @@ Criação de dataset ajustado para análises estatísticas mais robustas
 
 * Polígono de frequência e Ogiva (frequência acumulada)
 
+  
+
 -> Análises Estatísticas
 
 Cálculo de:
@@ -94,6 +104,8 @@ Distribuição por classes de idade
 
 Verificação da não normalidade da variável idade
 
+
+
 -> Principais Insights
 
 A maior concentração de casos ocorre em faixas etárias adultas e idosas
@@ -105,6 +117,8 @@ Predominância de registros em zonas urbanas
 A variável idade apresenta assimetria, confirmada por testes estatísticos
 
 Esses padrões reforçam a importância de análises demográficas em estudos epidemiológicos.
+
+
 
 -> Perguntas que este Projeto Responde
 
@@ -125,6 +139,8 @@ Há presença de outliers relevantes que impactam as análises estatísticas?
 Como a frequência de casos se distribui por classes de idade?
 
 Essas perguntas orientam toda a análise exploratória e justificam as escolhas estatísticas e gráficas realizadas.
+
+
 
 -> Diferenciais do Projeto
 
